@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Abhay Tiwari</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <!-- Font Awesome Icons -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+            Abhay's Portfolio
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="skills.html">Skills</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <!-- Dark Mode Toggle -->
+
+        <button id="theme-toggle">
+            🌙
+        </button>
+
+    </nav>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Feel free to connect with me through the links below
+                or send me a message directly.
+            </p>
+
+
+            <!-- ================= SOCIAL LINKS ================= -->
+
+            <div class="contact-links">
+
+                <!-- LinkedIn -->
+
+                <a href="http://www.linkedin.com/in/abhay-tiwari-06976739b"
+                   target="_blank"
+                   class="contact-card">
+
+                    <i class="fab fa-linkedin"></i>
+
+                    <span>
+                        LinkedIn
+                    </span>
+
+                </a>
+
+
+                <!-- GitHub -->
+
+                <a href="https://github.com/abhayq54-design"
+                   target="_blank"
+                   class="contact-card">
+
+                    <i class="fab fa-github"></i>
+
+                    <span>
+                        GitHub
+                    </span>
+
+                </a>
+
+
+                <!-- Email -->
+
+                <a href="mailto:abhayq54@gmail.com"
+                   class="contact-card">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <span>
+                        E-mail
+                    </span>
+
+                </a>
+
+
+                <!-- Resume PDF -->
+
+                <a href="resume.pdf"
+                   target="_blank"
+                   class="contact-card">
+
+                    <i class="fas fa-file-pdf"></i>
+
+                    <span>
+                        Resume
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- ================= CONTACT FORM ================= -->
+
+            <form id="contact-form">
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter Your Name">
+
+                    <small class="error"
+                           id="nameError"></small>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter Your Email">
+
+                    <small class="error"
+                           id="emailError"></small>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        placeholder="Write Your Message"></textarea>
+
+                    <small class="error"
+                           id="messageError"></small>
+
+                </div>
+
+
+                <button type="submit"
+                        class="submit-btn">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
